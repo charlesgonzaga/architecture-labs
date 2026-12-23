@@ -1,5 +1,6 @@
 <Solution>
   <Folder Name="/src/">
+    <Project Path="src/MyBank.Api/MyBank.Api.csproj" />
     <Project Path="src/MyBank.Core/MyBank.Core.csproj" />
     <Project Path="src/MyBank.Domain/MyBank.Domain.csproj" />
   </Folder>
