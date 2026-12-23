@@ -8,7 +8,7 @@ As regras de negócio e a API estão em [docs/mybank-domain.md](docs/mybank-doma
 
 ## Andamento
 
-O projeto está em construção. Os exemplos entram um de cada vez, começando pelo Monólito Modular, que serve de referência para os outros.
+O projeto está em construção. Os exemplos entram um de cada vez, começando pelo Monólito em Camadas, que serve de referência para os outros.
 
 ## Licença
 
