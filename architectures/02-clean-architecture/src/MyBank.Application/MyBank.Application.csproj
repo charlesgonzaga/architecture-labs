@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Casos de uso: conhecem só o domínio. Nenhum pacote de banco, HTTP ou framework. -->
+  <ItemGroup>
+    <ProjectReference Include="..\MyBank.Domain\MyBank.Domain.csproj" />
+  </ItemGroup>
+
+</Project>
